@@ -71,7 +71,7 @@ const Footer: React.FC = () => {
               <span className="whitespace-nowrap mr-2">Designed by</span>
               {/* TODO: replace href with the designer's website link */}
               <a href="#" target="_blank" rel="noopener noreferrer" className="opacity-80 hover:opacity-100 transition-opacity block">
-                <img src="slike/designer-logo.webp" alt="Logo oblikovalca" loading="lazy" decoding="async" className="h-9 w-auto object-contain" />
+                <img src="slike/designer-logo.webp" alt="Logo oblikovalca" loading="lazy" decoding="async" className="h-7 w-auto object-contain" />
               </a>
             </div>
           </div>
