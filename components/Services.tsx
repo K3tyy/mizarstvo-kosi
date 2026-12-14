@@ -25,15 +25,16 @@ const Services: React.FC<ServicesProps> = ({ onServiceClick }) => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {SERVICES.map((service, index) => (
-            <div 
+            <a 
               key={service.id} 
-              onClick={() => onServiceClick(service.id)}
-              className="group relative bg-wood-800 border border-wood-700 hover:border-wood-500 transition-all duration-500 overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-1"
+              href={`storitve/${service.id}/`}
+              onClick={(e) => { e.preventDefault(); onServiceClick(service.id); }}
+              className="block group relative bg-wood-800 border border-wood-700 hover:border-wood-500 transition-all duration-500 overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-1"
             >
               <div className="aspect-[4/3] overflow-hidden opacity-80 group-hover:opacity-100 transition-opacity">
                  <img 
                   src={service.image} 
-                  alt={service.title}
+                  alt={service.title} loading="lazy" decoding="async"
                   className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 grayscale group-hover:grayscale-0"
                  />
               </div>
@@ -52,7 +53,7 @@ const Services: React.FC<ServicesProps> = ({ onServiceClick }) => {
                   Več o tem <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
                 </span>
               </div>
-            </div>
+            </a>
           ))}
         </div>
       </div>

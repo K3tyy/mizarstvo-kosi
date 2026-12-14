@@ -8,19 +8,16 @@ import { ProjectImage } from '../types';
 interface ServicesPageProps {
   initialServiceId?: string | null;
   onNavigate?: (page: string) => void;
+  onSelectService?: (serviceId: string | null) => void;
 }
 
-const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigate }) => {
-  const [selectedServiceId, setSelectedServiceId] = useState<string | null>(initialServiceId || null);
-  const [selectedSubcategoryId, setSelectedSubcategoryId] = useState<string | null>(null);
+const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigate, onSelectService }) => {
+  // The selected service comes from the URL (storitve/<id>/), owned by App
+  const selectedServiceId = initialServiceId || null;
+  const [selectedSubcategoryId, setSelectedSubcategoryId] = useState<string | null>(
+    () => SERVICES.find(s => s.id === initialServiceId)?.subcategories?.[0]?.id ?? null
+  );
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
-
-  // Sync state if prop changes (e.g. navigation from home)
-  useEffect(() => {
-    if (initialServiceId) {
-      setSelectedServiceId(initialServiceId);
-    }
-  }, [initialServiceId]);
 
   // When service changes, set default subcategory if available
   useEffect(() => {
@@ -99,12 +96,13 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
       {selectedService ? (
          // DETAIL VIEW
          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
-            <button 
-               onClick={() => setSelectedServiceId(null)}
+            <a 
+               href="storitve/"
+               onClick={(e) => { if (onSelectService) { e.preventDefault(); onSelectService(null); } }}
                className="inline-flex items-center text-wood-600 hover:text-wood-900 font-bold uppercase text-xs md:text-sm tracking-wider mb-8 group transition-colors"
             >
                <ArrowLeft size={18} className="mr-2 group-hover:-translate-x-1 transition-transform" /> Nazaj na vse storitve
-            </button>
+            </a>
 
             {/* Top Presentation Grid */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-start mb-16">
@@ -215,7 +213,7 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
 
                   <div>
                      <Button 
-                       onClick={() => onNavigate ? onNavigate('kontakt') : window.location.hash = '#kontakt'} 
+                       onClick={() => onNavigate?.('kontakt')} 
                        fullWidth 
                        className="md:w-auto"
                      >
@@ -269,7 +267,7 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
                       >
                         <img 
                           src={image.url} 
-                          alt={image.title} 
+                          alt={image.title} loading="lazy" decoding="async"
                           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-wood-950/80 via-wood-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
@@ -358,15 +356,16 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
                {SERVICES.map((service) => (
-                  <div 
+                  <a 
                      key={service.id}
-                     onClick={() => setSelectedServiceId(service.id)}
+                     href={`storitve/${service.id}/`}
+                     onClick={(e) => { if (onSelectService) { e.preventDefault(); onSelectService(service.id); } }}
                      className="group bg-white border border-wood-100 hover:border-wood-300 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer overflow-hidden flex flex-col h-full"
                   >
                      <div className="h-56 md:h-64 overflow-hidden relative">
                         <img 
                            src={service.image} 
-                           alt={service.title} 
+                           alt={service.title} loading="lazy" decoding="async"
                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-wood-900/0 group-hover:bg-wood-900/20 transition-colors"></div>
@@ -381,7 +380,7 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
                            Več o tem <span className="ml-2 group-hover:translate-x-1 transition-transform">→</span>
                         </span>
                      </div>
-                  </div>
+                  </a>
                ))}
             </div>
          </div>

@@ -1,13 +1,14 @@
 
 import React from 'react';
-import { NAV_LINKS } from '../constants';
+import { NAV_LINKS, SERVICES } from '../constants';
+import { pathFor, PageType } from '../seo';
 import { Facebook, Instagram, Shield } from 'lucide-react';
 
 const Footer: React.FC = () => {
   return (
     <footer className="bg-wood-200 text-wood-900 pt-16 md:pt-20 pb-10 border-t border-wood-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 mb-12 md:mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12 mb-12 md:mb-16">
           
           {/* Brand */}
           <div className="text-center md:text-left">
@@ -23,8 +24,22 @@ const Footer: React.FC = () => {
             <ul className="space-y-3">
               {NAV_LINKS.map((link) => (
                 <li key={link.name}>
-                  <a href={`#${link.href}`} className="text-wood-800 hover:text-wood-500 transition-colors text-base font-serif italic hover:not-italic">
+                  <a href={pathFor(link.href as PageType) || './'} className="text-wood-800 hover:text-wood-500 transition-colors text-base font-serif italic hover:not-italic">
                     {link.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Services */}
+          <div className="text-center md:text-left">
+            <h4 className="text-sm font-bold uppercase tracking-widest mb-4 md:mb-6 text-wood-500">Storitve</h4>
+            <ul className="space-y-3">
+              {SERVICES.map((service) => (
+                <li key={service.id}>
+                  <a href={`storitve/${service.id}/`} className="text-wood-800 hover:text-wood-500 transition-colors text-base font-serif italic hover:not-italic">
+                    {service.title}
                   </a>
                 </li>
               ))}
@@ -38,6 +53,8 @@ const Footer: React.FC = () => {
               <li className="font-semibold">MK Mizarstvo Kosi d.o.o.</li>
               <li>Kolodvorska cesta 4</li>
               <li>2270 Ormož</li>
+              <li><a href="tel:+38651626066" className="hover:text-wood-500 transition-colors">051 626 066</a></li>
+              <li><a href="mailto:kosi.kristjan@gmail.com" className="hover:text-wood-500 transition-colors">kosi.kristjan@gmail.com</a></li>
               <li>Davčna št.: SI 65933281</li>
               <li className="pt-4 text-wood-600 text-xs">Ustanovitelj: Kristjan Kosi</li>
             </ul>
@@ -51,10 +68,10 @@ const Footer: React.FC = () => {
             </p>
             <span className="hidden md:block text-wood-400">|</span>
             <div className="text-wood-500 text-xs md:text-sm flex items-center justify-center md:justify-start gap-0.5">
-              <span className="whitespace-nowrap">Designed by</span>
+              <span className="whitespace-nowrap mr-2">Designed by</span>
+              {/* TODO: replace href with the designer's website link */}
               <a href="#" target="_blank" rel="noopener noreferrer" className="opacity-80 hover:opacity-100 transition-opacity block">
-                {/* Increased height to h-9 (36px) for better visibility without huge margins */}
-                <img src="slike/kevinlogo.webp" alt="Kevin" className="h-19 w-16 object-contain" />
+                <img src="slike/designer-logo.webp" alt="Logo oblikovalca" loading="lazy" decoding="async" className="h-9 w-auto object-contain" />
               </a>
             </div>
           </div>
@@ -62,10 +79,10 @@ const Footer: React.FC = () => {
           {/* Social Icons & Signature */}
           <div className="flex flex-col sm:flex-row items-center gap-4 md:gap-6">
              <div className="flex items-center gap-4">
-                <a href="#" className="text-wood-700 hover:text-wood-500 transition-colors bg-wood-100 p-2 rounded-full">
+                <a href="https://www.facebook.com/kristjan.kosi" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-wood-700 hover:text-wood-500 transition-colors bg-wood-100 p-2 rounded-full">
                   <Facebook size={20} />
                 </a>
-                <a href="#" className="text-wood-700 hover:text-wood-500 transition-colors bg-wood-100 p-2 rounded-full">
+                <a href="https://www.instagram.com/mkk_mizarstvo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-wood-700 hover:text-wood-500 transition-colors bg-wood-100 p-2 rounded-full">
                   <Instagram size={20} />
                 </a>
              </div>

@@ -13,7 +13,9 @@ const Hero: React.FC<HeroProps> = ({ onContactClick }) => {
       <div className="absolute inset-0 z-0">
         <img 
           src="slike/sivakuhinjaglavna.jpg" 
-          alt="Mizarska delavnica in pohištvo" 
+          alt="Siva kuhinja po meri z lesenimi detajli – MK mizarstvo Kosi, Ormož"
+          fetchPriority="high"
+          decoding="async"
           className="w-full h-full object-cover animate-pulse-slow scale-105"
           style={{ animationDuration: '20s' }}
         />
@@ -30,7 +32,7 @@ const Hero: React.FC<HeroProps> = ({ onContactClick }) => {
         <div className="max-w-3xl text-white">
           <div className="flex items-center gap-3 mb-4 md:mb-6">
             <span className="h-px w-8 md:w-12 bg-wood-300"></span>
-            <span className="text-wood-300 font-bold tracking-[0.2em] uppercase text-xs md:text-sm">Est. 2024</span>
+            <span className="text-wood-300 font-bold tracking-[0.2em] uppercase text-xs md:text-sm">Mizarstvo Ormož · Est. 2024</span>
           </div>
           
           <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold font-serif leading-[1.1] mb-6 md:mb-8 drop-shadow-lg">

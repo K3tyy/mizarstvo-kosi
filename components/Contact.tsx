@@ -24,12 +24,12 @@ const Contact: React.FC = () => {
             
             <div className="mb-10 lg:mb-16">
                 <span className="text-wood-400 font-bold uppercase tracking-[0.2em] text-xs md:text-sm block mb-4">
-                    Mizarstvo Kosi
+                    Kontakt · Mizarstvo Kosi, Ormož
                 </span>
-                <h2 className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-6 leading-tight">
+                <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-6 leading-tight">
                     Začnimo <br/>
                     <span className="text-wood-500">projekt.</span>
-                </h2>
+                </h1>
                 <p className="text-wood-300/60 text-lg md:text-xl max-w-md font-light">
                     Vaše želje, naše znanje. Stopite v stik z nami za unikatno pohištvo, ki bo trajalo generacije.
                 </p>

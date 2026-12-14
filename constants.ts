@@ -249,7 +249,6 @@ export const GALLERY_IMAGES: ProjectImage[] = [
 
   // MIZE
   { id: 22, url: 'slike/Okroglamiza1.webp', title: 'Masivna okrogla miza iz hrasta', category: 'mize' },
-  { id: 23, url: 'slike/Okroglamiza2.webp', title: 'Mizna plošča z naravno toplino lesa', category: 'mize' },
   { id: 24, url: 'slike/Okroglamiza3.jpeg', title: 'Miza po meri z zaščitnim oljnim premazom', category: 'mize' },
   { id: 25, url: 'slike/robmize.webp', title: 'Detajl obdelanega masivnega roba', category: 'mize' },
 
@@ -262,6 +261,7 @@ export const GALLERY_IMAGES: ProjectImage[] = [
   { id: 60, url: 'slike/lok-vrata-oreh.jpg', title: 'Dvokrilna ločna vrata iz oreha z zasteklitvijo', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 61, url: 'slike/notranja-vrata-oreh.jpg', title: 'Kazetna notranja vrata v orehovem furnirju', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 62, url: 'slike/vrata-detajl-oreh.jpg', title: 'Detajl profilirane obloge in kazet iz oreha', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 70, url: 'slike/Vratazsteklom1.webp', title: 'Notranja vrata z zasteklitvijo in hrastovim podbojem', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 63, url: 'slike/notranja-vrata-bela.jpg', title: 'Bela kazetna notranja vrata s profilirano oblogo', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 64, url: 'slike/vrata-detajl-bela.jpg', title: 'Detajl profilov belih kazetnih vrat', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 31, url: 'slike/Vrata1.jpg', title: 'Notranja vrata po meri', category: 'vrata', subcategory: 'notranja-vrata' },
@@ -273,13 +273,12 @@ export const GALLERY_IMAGES: ProjectImage[] = [
   { id: 37, url: 'slike/kljukaodvrat.jpg', title: 'Vrhunska kljuka in magnetna ključavnica', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 38, url: 'slike/stokodvrat.jpg', title: 'Natančna izdelava vratnega podboja', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 39, url: 'slike/vrata5.jpg', title: 'Notranja vrata poravnana s steno', category: 'vrata', subcategory: 'notranja-vrata' },
-  { id: 40, url: 'slike/vrata3.jpg', title: 'Notranja vrata z zasteklitvijo', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 40, url: 'slike/vrata3.jpg', title: 'Notranja vrata iz hrasta z naravnimi grčami', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 41, url: 'slike/kljukaodvrat1.jpg', title: 'Detajl premijskega okovja', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 43, url: 'slike/vrata4.jpg', title: 'Furnirana notranja vrata z mehkih zapiranjem', category: 'vrata', subcategory: 'notranja-vrata' },
 
   // STOPNICE
   { id: 44, url: 'slike/stopnice1.jpg', title: 'Hrastove masivne stopnice unikatnih oblik', category: 'stopnice' },
-  { id: 45, url: 'slike/stopnice2.jpg', title: 'Samonosne lesene stopnice', category: 'stopnice' },
   { id: 46, url: 'slike/stopnice3.jpg', title: 'Stopnice z varnostno ograjo', category: 'stopnice' },
   { id: 47, url: 'slike/stopnice4.jpg', title: 'Estetsko dovršene moderne stopnice', category: 'stopnice' },
   { id: 48, url: 'slike/stopnice5.jpg', title: 'Natančna obloga betonskih stopnic v les', category: 'stopnice' },

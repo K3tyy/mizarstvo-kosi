@@ -122,7 +122,7 @@ const AboutPage: React.FC = () => {
                       <div className="relative mb-6 overflow-hidden rounded-sm mx-auto aspect-[3/4] max-w-[300px] sm:max-w-none">
                          <img 
                            src={member.image} 
-                           alt={member.name} 
+                           alt={member.name} loading="lazy" decoding="async"
                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 filter grayscale group-hover:grayscale-0"
                          />
                          <div className="absolute inset-0 bg-wood-900/10 group-hover:bg-transparent transition-colors"></div>

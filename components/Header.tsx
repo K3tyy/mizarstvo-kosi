@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { NAV_LINKS } from '../constants';
+import { pathFor, PageType } from '../seo';
 
 interface HeaderProps {
   onNavigate: (page: string) => void;
@@ -49,7 +50,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, activePage }) => {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <a 
-              href="#" 
+              href="./" 
               onClick={(e) => handleLinkClick(e, 'domov')}
               className={`font-serif text-2xl font-bold tracking-tighter flex items-center gap-2 group`}
             >
@@ -65,7 +66,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, activePage }) => {
             {NAV_LINKS.map((link) => (
               <a
                 key={link.name}
-                href={`#${link.href}`}
+                href={pathFor(link.href as PageType) || './'}
                 onClick={(e) => handleLinkClick(e, link.href)}
                 className={`text-sm font-medium tracking-wide uppercase transition-all duration-300 relative group ${
                   isDarkText ? 'text-wood-800' : 'text-white/90 hover:text-white'
@@ -85,6 +86,8 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, activePage }) => {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
+              aria-label={isOpen ? 'Zapri meni' : 'Odpri meni'}
+              aria-expanded={isOpen}
               className={`p-2 transition-colors ${isDarkText ? 'text-wood-900' : 'text-white'}`}
             >
               {isOpen ? <X size={28} /> : <Menu size={28} />}
@@ -99,7 +102,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, activePage }) => {
           {NAV_LINKS.map((link) => (
             <a
               key={link.name}
-              href={`#${link.href}`}
+              href={pathFor(link.href as PageType) || './'}
               onClick={(e) => handleLinkClick(e, link.href)}
               className={`block text-2xl font-serif font-medium transition-colors ${activePage === link.href ? 'text-wood-600' : 'text-wood-900 hover:text-wood-600'}`}
             >

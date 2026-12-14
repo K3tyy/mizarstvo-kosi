@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
@@ -9,92 +8,108 @@ import ServicesPage from './components/ServicesPage';
 import Gallery from './components/Gallery';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import Faq from './components/Faq';
+import { PageType, RouteState, parsePath, pathFor, getRouteMeta } from './seo';
 
-// Define valid page types
-type PageType = 'domov' | 'o-nas' | 'storitve' | 'galerija' | 'kontakt';
+const BASE = import.meta.env.BASE_URL; // '/mizarstvo-kosi/'
 
-function App() {
-  const [currentPage, setCurrentPage] = useState<PageType>('domov');
-  const [targetServiceId, setTargetServiceId] = useState<string | null>(null);
+const relativePath = (pathname: string) =>
+  pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '');
 
-  // Handle browser back/forward buttons (basic implementation)
+interface AppProps {
+  /** Path relative to the site base; set during prerendering. */
+  initialPath?: string;
+}
+
+function App({ initialPath }: AppProps) {
+  const [route, setRoute] = useState<RouteState>(() =>
+    parsePath(initialPath ?? (typeof window !== 'undefined' ? relativePath(window.location.pathname) : ''))
+  );
+  const { page: currentPage, serviceId: targetServiceId } = route;
+
   useEffect(() => {
-    const handlePopState = () => {
-      // Remove hash
-      const hash = window.location.hash.replace('#', '');
-      if (hash && ['domov', 'o-nas', 'storitve', 'galerija', 'kontakt'].includes(hash)) {
-        setCurrentPage(hash as PageType);
-      } else {
-        setCurrentPage('domov');
-      }
-    };
+    // Old links used hash routes (#galerija); move them to the real URL.
+    const legacy = window.location.hash.replace('#', '');
+    if (legacy && ['domov', 'o-nas', 'storitve', 'galerija', 'kontakt'].includes(legacy)) {
+      const next = parsePath(legacy === 'domov' ? '' : legacy);
+      window.history.replaceState(null, '', BASE + pathFor(next.page, next.serviceId));
+      setRoute(next);
+    }
 
+    const handlePopState = () => setRoute(parsePath(relativePath(window.location.pathname)));
     window.addEventListener('popstate', handlePopState);
-    window.addEventListener('hashchange', handlePopState); // Also listen for hash changes
-    handlePopState(); // Check on load
+
+    // Handle clicks on any internal link (<a href="storitve/">) without a full reload.
+    const handleClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = (e.target as HTMLElement).closest('a');
+      if (!a || a.target || a.hasAttribute('download')) return;
+      const url = new URL(a.href, window.location.href);
+      if (url.origin !== window.location.origin || !url.pathname.startsWith(BASE)) return;
+      if (/\.[a-z0-9]+$/i.test(url.pathname)) return; // files (images, xml...)
+      e.preventDefault();
+      const next = parsePath(relativePath(url.pathname));
+      window.history.pushState(null, '', BASE + pathFor(next.page, next.serviceId));
+      setRoute(next);
+    };
+    document.addEventListener('click', handleClick);
 
     return () => {
       window.removeEventListener('popstate', handlePopState);
-      window.removeEventListener('hashchange', handlePopState);
+      document.removeEventListener('click', handleClick);
     };
   }, []);
 
-  // Scroll to top whenever page changes
+  // Keep title / description / canonical in sync and scroll to top on page change
   useEffect(() => {
+    const meta = getRouteMeta(route);
+    document.title = meta.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', new URL(meta.path, window.location.origin + BASE).href);
     window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [currentPage]);
+  }, [currentPage, targetServiceId]);
 
-  const navigateTo = (page: string) => {
-    const validPage = page as PageType;
-    setCurrentPage(validPage);
-    
-    // If we are navigating to something other than services, reset the target service
-    // This ensures if they click "Services" in menu later, they get the list view
-    if (validPage !== 'storitve') {
-      setTargetServiceId(null);
-    }
-
-    window.location.hash = page;
-    window.scrollTo({ top: 0, behavior: 'instant' });
+  const navigateTo = (page: string, serviceId: string | null = null) => {
+    const next: RouteState = { page: page as PageType, serviceId: page === 'storitve' ? serviceId : null };
+    window.history.pushState(null, '', BASE + pathFor(next.page, next.serviceId));
+    setRoute(next);
   };
 
-  const handleServiceClick = (serviceId: string) => {
-    setTargetServiceId(serviceId);
-    navigateTo('storitve');
-  };
+  const handleServiceClick = (serviceId: string | null) => navigateTo('storitve', serviceId);
 
   return (
     <div className="min-h-screen bg-wood-50 flex flex-col">
       <Header onNavigate={navigateTo} activePage={currentPage} />
-      
+
       <main className="flex-grow">
         {currentPage === 'domov' && (
           <>
             <Hero onContactClick={() => navigateTo('kontakt')} />
-            {/* Home shows previews of other sections */}
             <About />
-            <Services onServiceClick={handleServiceClick} /> 
-            {/* Gallery Preview removed as requested */}
+            <Services onServiceClick={handleServiceClick} />
           </>
         )}
 
-        {currentPage === 'o-nas' && (
-          <AboutPage />
-        )}
+        {currentPage === 'o-nas' && <AboutPage />}
 
         {currentPage === 'storitve' && (
-          <ServicesPage initialServiceId={targetServiceId} />
+          <ServicesPage
+            initialServiceId={targetServiceId}
+            onSelectService={handleServiceClick}
+            onNavigate={navigateTo}
+          />
         )}
 
-        {currentPage === 'galerija' && (
-          <Gallery isPreview={false} />
-        )}
+        {currentPage === 'galerija' && <Gallery isPreview={false} />}
 
         {currentPage === 'kontakt' && (
-          <Contact />
+          <>
+            <Contact />
+            <Faq />
+          </>
         )}
       </main>
-      
+
       <Footer />
     </div>
   );

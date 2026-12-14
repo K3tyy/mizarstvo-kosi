@@ -6,7 +6,7 @@
   "homepage": "https://k3tyy.github.io/mizarstvo-kosi",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
     "deploy": "npm run build && gh-pages -d dist"
   },
