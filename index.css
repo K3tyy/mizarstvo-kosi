@@ -1,3 +1,26 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --color-wood-50: #FAF9F6;
+  --color-wood-100: #F5F1E8;
+  --color-wood-200: #EBE5DA;
+  --color-wood-300: #D4A373;
+  --color-wood-400: #C08F71;
+  --color-wood-500: #A67C52;
+  --color-wood-600: #8C6239;
+  --color-wood-700: #6B4C35;
+  --color-wood-800: #4A3728;
+  --color-wood-900: #271C19;
+  --color-wood-950: #1A1210;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+}
