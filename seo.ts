@@ -1,9 +1,9 @@
 // Shared SEO data: used by the app (client-side title updates) and by
 // scripts/prerender.mjs (static HTML per route, sitemap, JSON-LD).
-import { SERVICES } from './constants';
+import { SERVICES, BUSINESS_NAME } from './constants';
 
 export const SITE_URL = 'https://k3tyy.github.io/mizarstvo-kosi/';
-export const SITE_NAME = 'MK mizarstvo Kristjan Kosi d.o.o.';
+export const SITE_NAME = BUSINESS_NAME;
 
 export type PageType = 'domov' | 'o-nas' | 'storitve' | 'galerija' | 'kontakt';
 
@@ -46,7 +46,7 @@ export const getRouteMeta = (state: RouteState): RouteMeta => {
     case 'o-nas':
       return {
         path,
-        title: 'O nas | MK Mizarstvo Kosi',
+        title: 'O nas | MK Mizarstvo Kristjan Kosi',
         description: 'Družinsko mizarstvo iz Ormoža. Kristjan Kosi nadaljuje očetovo mizarsko tradicijo in izdeluje pohištvo po meri za Prlekijo, Ptuj, Ljutomer in okolico.',
       };
     case 'storitve': {
@@ -54,28 +54,28 @@ export const getRouteMeta = (state: RouteState): RouteMeta => {
       if (s) {
         return {
           path,
-          title: `${s.title} | MK Mizarstvo Kosi`,
+          title: `${s.title} | MK Mizarstvo Kristjan Kosi`,
           description: `${s.title} iz lastne mizarske delavnice v Ormožu. ${s.description} Izmera, 3D izris, izdelava in montaža.`.slice(0, 300),
           image: s.image,
         };
       }
       return {
         path,
-        title: 'Storitve | MK Mizarstvo Kosi',
+        title: 'Storitve | MK Mizarstvo Kristjan Kosi',
         description: 'Mizarske storitve v Ormožu: kuhinje po meri, vgradne omare, notranja in vhodna vrata, lesena okna (Eko sklad), stopnice, mize in opremljanje celotnih stanovanj.',
       };
     }
     case 'galerija':
       return {
         path,
-        title: 'Galerija | MK Mizarstvo Kosi',
-        description: 'Fotografije izdelanih kuhinj, vgradnih omar, notranjih vrat, stopnic, miz in opreme stanovanj iz mizarske delavnice MK mizarstvo Kosi, Ormož.',
+        title: 'Galerija | MK Mizarstvo Kristjan Kosi',
+        description: 'Fotografije izdelanih kuhinj, vgradnih omar, notranjih vrat, stopnic, miz in opreme stanovanj iz mizarske delavnice MK Mizarstvo Kristjan Kosi, Ormož.',
       };
     case 'kontakt':
       return {
         path,
-        title: 'Kontakt | MK Mizarstvo Kosi',
-        description: 'Pokličite 051 626 066 ali pišite na kosi.kristjan@gmail.com. MK mizarstvo Kristjan Kosi d.o.o., Kolodvorska cesta 4, 2270 Ormož. Svetovanje, izmera in ponudba.',
+        title: 'Kontakt | MK Mizarstvo Kristjan Kosi',
+        description: 'Pokličite 051 626 066 ali 031 286 999, pišite na kristjan.kosimk@gmail.com. MK Mizarstvo Kristjan Kosi d.o.o., Kolodvorska cesta 4, 2270 Ormož. Svetovanje, izmera in ponudba.',
       };
     default:
       return {
@@ -89,7 +89,7 @@ export const getRouteMeta = (state: RouteState): RouteMeta => {
 export const FAQ: { q: string; a: string }[] = [
   {
     q: 'Kje se nahaja mizarstvo Kosi?',
-    a: 'MK mizarstvo Kristjan Kosi d.o.o. ima sedež na Kolodvorski cesti 4, 2270 Ormož. Delamo v Ormožu, Prlekiji, na Ptuju, v Ljutomeru in okolici.',
+    a: 'MK Mizarstvo Kristjan Kosi d.o.o. ima sedež na Kolodvorski cesti 4, 2270 Ormož. Delamo v Ormožu, Prlekiji, na Ptuju, v Ljutomeru in okolici.',
   },
   {
     q: 'Katere izdelke izdelujete?',
@@ -109,6 +109,6 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Kako naročim ponudbo?',
-    a: 'Pokličite nas na 051 626 066 ali pišite na kosi.kristjan@gmail.com. Dogovorimo se za ogled in izmero ter pripravimo ponudbo.',
+    a: 'Pokličite nas na 051 626 066 ali 031 286 999 oziroma pišite na kristjan.kosimk@gmail.com. Dogovorimo se za ogled in izmero ter pripravimo ponudbo.',
   },
 ];

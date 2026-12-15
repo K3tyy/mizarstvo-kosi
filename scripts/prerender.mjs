@@ -11,7 +11,7 @@ const dist = path.join(root, 'dist');
 const ssrDir = path.join(root, 'dist-ssr');
 
 const ssr = await import(pathToFileURL(path.join(ssrDir, 'entry-server.js')).href);
-const { render, getRouteMeta, SERVICES, GALLERY_IMAGES, FAQ, SITE_URL, SITE_NAME } = ssr;
+const { render, getRouteMeta, SERVICES, GALLERY_IMAGES, imagesForService, CONTACTS, FAQ, SITE_URL, SITE_NAME } = ssr;
 
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf-8');
 const HERO_PRELOAD = /\s*<!-- Hero image[^\n]*\n\s*<link rel="preload" as="image"[^>]*>/;
@@ -84,7 +84,7 @@ function pageJsonLd(route, meta) {
     blocks.push({
       '@context': 'https://schema.org',
       '@type': 'ImageGallery',
-      name: 'Galerija izdelkov MK mizarstvo Kosi',
+      name: 'Galerija izdelkov MK Mizarstvo Kristjan Kosi',
       url: abs(meta.path),
       author: { '@id': BUSINESS_ID },
       associatedMedia: GALLERY_IMAGES.map((img) => ({
@@ -150,7 +150,7 @@ write('404.html', template
 
 // sitemap.xml (with image entries for Google Images)
 const imagesFor = (route) => {
-  if (route.serviceId) return GALLERY_IMAGES.filter((i) => i.category === route.serviceId);
+  if (route.serviceId) return imagesForService(route.serviceId);
   if (route.page === 'galerija') return GALLERY_IMAGES;
   return [];
 };
@@ -170,11 +170,10 @@ const llms = `# ${SITE_NAME}
 
 > Družinsko mizarstvo iz Ormoža (Slovenija), ustanovljeno leta 2024. Izdelujemo pohištvo po meri – kuhinje, omare, vrata, lesena okna, stopnice in mize – od pogovora, izmere in 3D izrisa do lastne izdelave in strokovne montaže. Delamo v Ormožu, Prlekiji, na Ptuju, v Ljutomeru in okolici.
 
-- Podjetje: ${SITE_NAME}
-- Ustanovitelj: Kristjan Kosi, mizar (znanje pridobil v očetovi mizarski delavnici)
+- Podjetje: ${SITE_NAME} (kratica MKK)
+- Lastnik in direktor: Kristjan Kosi (znanje pridobil v očetovi mizarski delavnici)
 - Naslov: Kolodvorska cesta 4, 2270 Ormož, Slovenija
-- Telefon: +386 51 626 066 (051 626 066)
-- E-pošta: kosi.kristjan@gmail.com
+${CONTACTS.map((c) => `- ${c.name}: tel. ${c.phone}, ${c.email}`).join('\n')}
 - Davčna številka: SI 65933281
 - Facebook: https://www.facebook.com/kristjan.kosi
 - Instagram: https://www.instagram.com/mkk_mizarstvo/
@@ -195,7 +194,7 @@ ${FAQ.map(({ q, a }) => `- **${q}** ${a}`).join('\n')}
 ## Strani
 
 - [Domov](${SITE_URL})
-- [O nas](${abs('o-nas/')}): zgodba podjetja in ekipa
+- [O nas](${abs('o-nas/')}): zgodba podjetja
 - [Storitve](${abs('storitve/')})
 - [Galerija](${abs('galerija/')}): fotografije izdelanih kuhinj, omar, vrat, stopnic in miz
 - [Kontakt](${abs('kontakt/')})

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { GALLERY_IMAGES, SERVICES } from '../constants';
+import { imagesForService, SERVICES } from '../constants';
 import { Plus, ArrowLeft, Image as ImageIcon, X, ChevronLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import { ProjectImage } from '../types';
 
@@ -34,7 +34,7 @@ const Gallery: React.FC<GalleryProps> = ({ isPreview = false, onViewAll }) => {
 
   // Helper to get all images for category
   const getCategoryImages = (catId: string): ProjectImage[] => {
-    return GALLERY_IMAGES.filter(img => img.category === catId);
+    return imagesForService(catId);
   };
 
   const currentCategory = SERVICES.find(s => s.id === selectedCategory);
@@ -74,7 +74,7 @@ const Gallery: React.FC<GalleryProps> = ({ isPreview = false, onViewAll }) => {
   // 1. Detail View (Images of a specific category)
   if (selectedCategory) {
     const categoryTitle = currentCategory?.title || 'Galerija';
-    const subcategories = currentCategory?.subcategories || [];
+    const subcategories = (currentCategory?.subcategories || []).filter(sub => baseImages.some(img => img.subcategory === sub.id));
 
     return (
       <div className="min-h-screen bg-wood-50 pb-24">
@@ -234,7 +234,7 @@ const Gallery: React.FC<GalleryProps> = ({ isPreview = false, onViewAll }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 md:mt-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-           {SERVICES.filter((service) => service.id !== 'oprema-stanovanj').map((service) => (
+           {SERVICES.map((service) => (
               <div 
                  key={service.id}
                  onClick={() => setSelectedCategory(service.id)}

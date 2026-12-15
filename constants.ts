@@ -1,6 +1,13 @@
 
 import { ChefHat, Archive, DoorOpen, Table, AppWindow, Layers } from 'lucide-react';
-import { ServiceItem, ProcessStep, ProjectImage, TeamMember } from './types';
+import { ServiceItem, ProcessStep, ProjectImage } from './types';
+
+export const BUSINESS_NAME = 'MK Mizarstvo Kristjan Kosi d.o.o.';
+
+export const CONTACTS = [
+  { name: 'Kristjan Kosi', phone: '051 626 066', tel: '+38651626066', email: 'kristjan.kosimk@gmail.com' },
+  { name: 'Jože Kosi', phone: '031 286 999', tel: '+38631286999', email: 'kosi.joze@gmail.com' },
+];
 
 export const NAV_LINKS = [
   { name: 'Domov', href: 'domov' },
@@ -8,21 +15,6 @@ export const NAV_LINKS = [
   { name: 'Storitve', href: 'storitve' },
   { name: 'Galerija', href: 'galerija' },
   { name: 'Kontakt', href: 'kontakt' },
-];
-
-export const TEAM: TeamMember[] = [
-  {
-    id: 1,
-    name: 'Kristjan Kosi',
-    role: 'Ustanovitelj & Glavni mizar',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop'
-  },
-  {
-    id: 2,
-    name: 'Jože Kosi',
-    role: 'Strokovna montaža',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop'
-  }
 ];
 
 export const SERVICES: ServiceItem[] = [
@@ -45,7 +37,7 @@ export const SERVICES: ServiceItem[] = [
     id: 'omare',
     title: 'Omare',
     description: 'Funkcionalne in estetske omare po meri z možnostjo izbire med vgradnimi omarami, klasičnimi omarami in skritimi prehodi.',
-    fullDescription: 'Izdelujemo vse vrste omar po meri. Uporabnikom omogočamo popolno prilagoditev med klasičnimi omarami in vgradnimi omarami z dodatnimi možnostmi ter funkcijami po želji stranke.',
+    fullDescription: 'Izdelujemo vse vrste omar po meri. Uporabnikom omogočamo popolno prilagoditev med klasičnimi omarami in vgradnimi omarami z dodatnimi možnostmi ter funkcijami po želji stranke. Zunanjost in notranjost omare si stranka prilagodi sama: izbere videz in materiale, v notranjosti pa fiksne ali izvlečne obešalnike za oblačila ter število polic in predalov.',
     subcategories: [
       {
         id: 'vgradne',
@@ -82,10 +74,11 @@ export const SERVICES: ServiceItem[] = [
       '100% izkoristek prostora (od tal do stropa)',
       'Tiho in mehko zapiranje vrat in predalov',
       'Prilagojene rešitve za vsak prostor',
+      'Notranjost po vaši izbiri: fiksni ali izvlečni obešalniki, police in predali',
       'Možnost vgradnje skritih prehodov (omara kot vrata)'
     ],
     icon: Archive,
-    image: 'slike/belaomara.jpg'
+    image: 'slike/ratanomara-bela.jpg'
   },
   {
     id: 'mize',
@@ -154,7 +147,7 @@ export const SERVICES: ServiceItem[] = [
       'Kakovostno okovje in magnetne ključavnice'
     ],
     icon: DoorOpen,
-    image: 'slike/Vratazsteklom1.webp'
+    image: 'slike/vrata-kotna-bela.jpg'
   },
   {
     id: 'stopnice',
@@ -168,7 +161,7 @@ export const SERVICES: ServiceItem[] = [
       'Kombinacije z ograjami (les, steklo, inox) za estetsko dovršenost'
     ],
     icon: Layers,
-    image: 'slike/stopnice1.jpg'
+    image: 'slike/stopnice3.jpg'
   },
   {
     id: 'oprema-stanovanj',
@@ -182,7 +175,7 @@ export const SERVICES: ServiceItem[] = [
       'Natančna izmera, 3D načrtovanje, lastna izdelava in strokovna montaža'
     ],
     icon: Layers,
-    image: 'slike/belakuhinja.jpg'
+    image: 'slike/topniska-delovni-koticek.jpg'
   }
 ];
 
@@ -216,9 +209,11 @@ export const PROCESS_STEPS: ProcessStep[] = [
 
 export const GALLERY_IMAGES: ProjectImage[] = [
   // KUHINJE
-  { id: 49, url: 'slike/modrakuhinja.jpg', title: 'Modra kuhinja v klasičnem slogu z medeninastimi ročaji', category: 'kuhinje' },
-  { id: 50, url: 'slike/modrakuhinja-stedilnik.jpg', title: 'Kuhinjski niz s plinsko kuhalno ploščo in nišo za aparate', category: 'kuhinje' },
-  { id: 51, url: 'slike/modrakuhinja-visoke.jpg', title: 'Visoke kuhinjske omare z vgrajenim hladilnikom', category: 'kuhinje' },
+  { id: 101, url: 'slike/topniska-kuhinja.jpg', title: 'Kuhinja po meri z osvetljenim regalom v orehovem dekorju', category: 'kuhinje', alsoIn: ['oprema-stanovanj'] },
+  { id: 102, url: 'slike/topniska-kuhinja-pult.jpg', title: 'Kotna kuhinja brez ročajev z LED osvetlitvijo pulta', category: 'kuhinje' },
+  { id: 49, url: 'slike/modrakuhinja.jpg', title: 'Modra kuhinja v klasičnem slogu z medeninastimi ročaji', category: 'kuhinje', alsoIn: ['oprema-stanovanj'] },
+  { id: 50, url: 'slike/modrakuhinja-stedilnik.jpg', title: 'Kuhinjski niz s plinsko kuhalno ploščo in nišo za aparate', category: 'kuhinje', alsoIn: ['oprema-stanovanj'] },
+  { id: 51, url: 'slike/modrakuhinja-visoke.jpg', title: 'Visoke kuhinjske omare z vgrajenim hladilnikom', category: 'kuhinje', alsoIn: ['oprema-stanovanj'] },
   { id: 1, url: 'slike/belakuhinja.jpg', title: 'Svetla moderna kuhinja', category: 'kuhinje' },
   { id: 2, url: 'slike/belakuhinja1.jpg', title: 'Kuhinja z otokom in vgradnimi aparati', category: 'kuhinje' },
   { id: 3, url: 'slike/sivakuhinja.jpg', title: 'Moderna siva kuhinja z Blum okovjem', category: 'kuhinje' },
@@ -231,23 +226,23 @@ export const GALLERY_IMAGES: ProjectImage[] = [
   { id: 11, url: 'slike/belorjavakuhinja.jpg', title: 'Kombinacija toplega lesa in bele elegance', category: 'kuhinje' },
 
   // OMARE
-  { id: 52, url: 'slike/ratanomara-zaobljena.jpg', title: 'Zaobljena omara z ratanom v spalnici', category: 'omare', subcategory: 'klasicne' },
-  { id: 53, url: 'slike/ratanomara-hodnik.jpg', title: 'Vgradna omara na hodniku z ratan polnili', category: 'omare', subcategory: 'vgradne' },
-  { id: 54, url: 'slike/ratanomara-bela.jpg', title: 'Garderobna stena z belimi okvirji in ratanom', category: 'omare', subcategory: 'vgradne' },
+  { id: 103, url: 'slike/topniska-tv-stena.jpg', title: 'Vgradna omarna stena z nišo za televizor', category: 'omare', subcategory: 'vgradne', alsoIn: ['oprema-stanovanj'] },
+  { id: 104, url: 'slike/topniska-kabinet-omara.jpg', title: 'Vgradna omara od tal do stropa v kabinetu', category: 'omare', subcategory: 'vgradne' },
+  { id: 105, url: 'slike/topniska-predsoba.jpg', title: 'Vgradna omara v predsobi s klopjo in LED osvetlitvijo', category: 'omare', subcategory: 'vgradne', alsoIn: ['oprema-stanovanj'] },
+  { id: 106, url: 'slike/topniska-spalnica.jpg', title: 'Vgradna omara v spalnici', category: 'omare', subcategory: 'vgradne', alsoIn: ['oprema-stanovanj'] },
+  { id: 52, url: 'slike/ratanomara-zaobljena.jpg', title: 'Zaobljena omara z ratanom v spalnici', category: 'omare', subcategory: 'klasicne', alsoIn: ['oprema-stanovanj'] },
+  { id: 53, url: 'slike/ratanomara-hodnik.jpg', title: 'Vgradna omara na hodniku z ratan polnili', category: 'omare', subcategory: 'vgradne', alsoIn: ['oprema-stanovanj'] },
+  { id: 54, url: 'slike/ratanomara-bela.jpg', title: 'Vgradna garderobna omara z ratan polnili', category: 'omare', subcategory: 'vgradne', alsoIn: ['oprema-stanovanj'] },
   { id: 55, url: 'slike/spalnica-vgradna.jpg', title: 'Vgradne omare okoli postelje z lokom in obloženo steno', category: 'omare', subcategory: 'vgradne' },
-  { id: 56, url: 'slike/ratanomara-kopalnica.jpg', title: 'Vgradna omara za pralni stroj v kopalnici', category: 'omare', subcategory: 'vgradne' },
+  { id: 56, url: 'slike/ratanomara-kopalnica.jpg', title: 'Vgradna omara za pralni stroj v kopalnici', category: 'omare', subcategory: 'vgradne', alsoIn: ['oprema-stanovanj'] },
   { id: 57, url: 'slike/stenska-obloga-omara.jpg', title: 'Vgradna omara v stenski oblogi z notranjim oknom', category: 'omare', subcategory: 'vgradne' },
-  { id: 58, url: 'slike/Omarica1.jpeg', title: 'Predalnik po meri v lesnem dekorju', category: 'omare', subcategory: 'klasicne' },
-  { id: 12, url: 'slike/belaomara.jpg', title: 'Vgradni garderobni sistem od tal do stropa', category: 'omare', subcategory: 'vgradne' },
-  { id: 13, url: 'slike/Belaomara1.jpeg', title: 'Vgradna omara z maksimalnim izkoristkom', category: 'omare', subcategory: 'vgradne' },
-  { id: 15, url: 'slike/Belaomara3.jpeg', title: 'Notranja osvetlitev in predali omare', category: 'omare', subcategory: 'vgradne' },
-  { id: 16, url: 'slike/Rjavaomara1.jpg', title: 'Garderobna omara v toplem lesnem dekorju', category: 'omare', subcategory: 'klasicne' },
-  { id: 17, url: 'slike/Rjavaomara2.jpg', title: 'Klasična prostostoječa omara po meri', category: 'omare', subcategory: 'klasicne' },  
-  { id: 19, url: 'slike/omara1.jpg', title: 'Prilagojena omara za mansardni prostor', category: 'omare', subcategory: 'vgradne' },  
-  { id: 20, url: 'slike/omara2.jpg', title: 'Omara s tihim zapiranjem vrat', category: 'omare', subcategory: 'vgradne' },  
-  { id: 21, url: 'slike/omara3.jpg', title: 'Garderobni sestav z integriranim prehodom', category: 'omare', subcategory: 'skriti-prehodi' },  
+  { id: 58, url: 'slike/Omarica1.jpeg', title: 'Shranjevalna omara iz masivnega lesa oreha s posebnimi ročaji in LED osvetlitvijo', category: 'omare', subcategory: 'klasicne' },
+  { id: 12, url: 'slike/belaomara.jpg', title: 'Vgradna omara v stilu', category: 'omare', subcategory: 'vgradne' },
+  { id: 16, url: 'slike/Rjavaomara1.jpg', title: 'Vgradna omara z drsnimi vrati v prostoru', category: 'omare', subcategory: 'vgradne' },
+  { id: 17, url: 'slike/Rjavaomara2.jpg', title: 'Vgradna omara z drsnimi vrati, obešalnikom, predali in LED osvetlitvijo', category: 'omare', subcategory: 'vgradne' },  
 
   // MIZE
+  { id: 107, url: 'slike/zunanja-miza-nadstresnica.jpg', title: 'Zunanja lesena miza s klopmi in nadstrešnico', category: 'mize' },
   { id: 22, url: 'slike/Okroglamiza1.webp', title: 'Masivna okrogla miza iz hrasta', category: 'mize' },
   { id: 24, url: 'slike/Okroglamiza3.jpeg', title: 'Miza po meri z zaščitnim oljnim premazom', category: 'mize' },
   { id: 25, url: 'slike/robmize.webp', title: 'Detajl obdelanega masivnega roba', category: 'mize' },
@@ -258,6 +253,17 @@ export const GALLERY_IMAGES: ProjectImage[] = [
   { id: 27, url: 'slike/okna2.jpg', title: 'Detajl lesenega okenskega profila in okovja', category: 'okna' },
 
   // VRATA
+  { id: 108, url: 'slike/vrata-kotna-bela.jpg', title: 'Bela notranja vrata s profilirano oblogo v kotni postavitvi', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 109, url: 'slike/vrata-hodnik-bela.jpg', title: 'Komplet belih notranjih vrat na hodniku', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 110, url: 'slike/dvokrilna-vrata-bela.jpg', title: 'Dvokrilna bela kasetna vrata', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 111, url: 'slike/vrata-nadsvetloba-bela.jpg', title: 'Stilna bela vrata z nadsvetlobo', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 112, url: 'slike/vhodna-vrata-dvokrilna.jpg', title: 'Dvokrilna vhodna vrata s kasetami in kovano mrežo', category: 'vrata', subcategory: 'vhodna-vrata' },
+  { id: 113, url: 'slike/vhodna-vrata-macesen.jpg', title: 'Lesena vhodna vrata za brunarico', category: 'vrata', subcategory: 'vhodna-vrata' },
+  { id: 114, url: 'slike/vrata-poravnana-grce.jpg', title: 'Vrata, poravnana s steno, z naravnimi grčami', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 115, url: 'slike/notranja-vrata-hrast.jpg', title: 'Furnirana notranja vrata s širokim podbojem', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 116, url: 'slike/notranja-vrata-svetli-hrast.jpg', title: 'Notranja vrata v svetlem furnirju s črno kljuko', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 117, url: 'slike/notranja-vrata-temna.jpg', title: 'Notranja vrata v temnem furnirju', category: 'vrata', subcategory: 'notranja-vrata' },
+  { id: 118, url: 'slike/notranja-vrata-siva.jpg', title: 'Siva notranja vrata s črno kljuko', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 60, url: 'slike/lok-vrata-oreh.jpg', title: 'Dvokrilna ločna vrata iz oreha z zasteklitvijo', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 61, url: 'slike/notranja-vrata-oreh.jpg', title: 'Kazetna notranja vrata v orehovem furnirju', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 62, url: 'slike/vrata-detajl-oreh.jpg', title: 'Detajl profilirane obloge in kazet iz oreha', category: 'vrata', subcategory: 'notranja-vrata' },
@@ -267,26 +273,31 @@ export const GALLERY_IMAGES: ProjectImage[] = [
   { id: 31, url: 'slike/Vrata1.jpg', title: 'Notranja vrata po meri', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 32, url: 'slike/notranjastilnavrata.jpg', title: 'Stilna notranja vrata', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 33, url: 'slike/notranjastilnavrata1.jpg', title: 'Bela lakirana notranja vrata', category: 'vrata', subcategory: 'notranja-vrata' },
-  { id: 34, url: 'slike/Starinskavrata1.jpg', title: 'Vhodna masivna vrata z visoko varnostjo', category: 'vrata', subcategory: 'vhodna-vrata' },
-  { id: 35, url: 'slike/Starinskavrata2.jpg', title: 'Vhodna vrata z zanesljivo izolativnostjo', category: 'vrata', subcategory: 'vhodna-vrata' },
+  { id: 34, url: 'slike/Starinskavrata1.jpg', title: 'Izdelava vrat v skladu s smernicami ZVKDS (Zavod za varstvo kulturne dediščine Slovenije)', category: 'vrata', subcategory: 'vhodna-vrata' },
+  { id: 35, url: 'slike/Starinskavrata2.jpg', title: 'Izdelava vrat v skladu s smernicami ZVKDS (Zavod za varstvo kulturne dediščine Slovenije)', category: 'vrata', subcategory: 'vhodna-vrata' },
   { id: 36, url: 'slike/vrata2.jpg', title: 'Moderna notranja vrata s skritim podbojem', category: 'vrata', subcategory: 'notranja-vrata' },
-  { id: 37, url: 'slike/kljukaodvrat.jpg', title: 'Vrhunska kljuka in magnetna ključavnica', category: 'vrata', subcategory: 'notranja-vrata' },
-  { id: 38, url: 'slike/stokodvrat.jpg', title: 'Natančna izdelava vratnega podboja', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 39, url: 'slike/vrata5.jpg', title: 'Notranja vrata poravnana s steno', category: 'vrata', subcategory: 'notranja-vrata' },
   { id: 40, url: 'slike/vrata3.jpg', title: 'Notranja vrata iz hrasta z naravnimi grčami', category: 'vrata', subcategory: 'notranja-vrata' },
-  { id: 41, url: 'slike/kljukaodvrat1.jpg', title: 'Detajl premijskega okovja', category: 'vrata', subcategory: 'notranja-vrata' },
-  { id: 43, url: 'slike/vrata4.jpg', title: 'Furnirana notranja vrata z mehkih zapiranjem', category: 'vrata', subcategory: 'notranja-vrata' },
 
   // STOPNICE
-  { id: 44, url: 'slike/stopnice1.jpg', title: 'Hrastove masivne stopnice unikatnih oblik', category: 'stopnice' },
+  { id: 119, url: 'slike/stopnice-hrast-temne.jpg', title: 'Lesene stopnice na kovinski konstrukciji', category: 'stopnice' },
+  { id: 120, url: 'slike/stopnice-zavite.jpg', title: 'Zavite lesene stopnice z ograjo', category: 'stopnice' },
+  { id: 121, url: 'slike/stopnice-zavite-ograja.jpg', title: 'Ukrivljena lesena ograja zavitih stopnic', category: 'stopnice' },
   { id: 46, url: 'slike/stopnice3.jpg', title: 'Stopnice z varnostno ograjo', category: 'stopnice' },
   { id: 47, url: 'slike/stopnice4.jpg', title: 'Estetsko dovršene moderne stopnice', category: 'stopnice' },
-  { id: 48, url: 'slike/stopnice5.jpg', title: 'Natančna obloga betonskih stopnic v les', category: 'stopnice' },
 
   // OPREMA STANOVANJ
+  { id: 122, url: 'slike/topniska-delovni-koticek.jpg', title: 'Delovni kotiček z vgradno omaro in LED osvetlitvijo', category: 'oprema-stanovanj' },
+  { id: 123, url: 'slike/topniska-dnevna.jpg', title: 'Opremljen dnevni prostor', category: 'oprema-stanovanj' },
+  { id: 124, url: 'slike/topniska-kopalnica.jpg', title: 'Kopalniško pohištvo po meri', category: 'oprema-stanovanj' },
+  { id: 125, url: 'slike/topniska-ogledalo.jpg', title: 'Predsoba z osvetljenim ogledalom', category: 'oprema-stanovanj' },
   { id: 65, url: 'slike/dnevna-tv-stena.jpg', title: 'TV stena z omarami in ratan vrati', category: 'oprema-stanovanj' },
   { id: 66, url: 'slike/knjizna-omara.jpg', title: 'Knjižna polica z lokom čez celo steno', category: 'oprema-stanovanj' },
   { id: 67, url: 'slike/kopalniski-element.jpg', title: 'Kopalniški element s predali po meri', category: 'oprema-stanovanj' },
   { id: 68, url: 'slike/police-oreh.jpg', title: 'Orehove police in okvir ogledala v kopalnici', category: 'oprema-stanovanj' },
   { id: 69, url: 'slike/wc-obloga.jpg', title: 'Stenska obloga in orehov pult v WC-ju', category: 'oprema-stanovanj' },
 ];
+
+/** Photos for a service, including ones that mainly belong to another category. */
+export const imagesForService = (serviceId: string): ProjectImage[] =>
+  GALLERY_IMAGES.filter(img => img.category === serviceId || img.alsoIn?.includes(serviceId));

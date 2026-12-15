@@ -1,15 +1,15 @@
 
 import React, { useState } from 'react';
 import { Mail, Phone, MapPin, ShieldCheck, ArrowRight, Copy, Check } from 'lucide-react';
+import { CONTACTS, BUSINESS_NAME } from '../constants';
 
 const Contact: React.FC = () => {
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<string | null>(null);
 
-  const copyEmail = (e: React.MouseEvent) => {
-    e.preventDefault();
-    navigator.clipboard.writeText('kosi.kristjan@gmail.com');
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+  const copyEmail = (email: string) => {
+    navigator.clipboard.writeText(email);
+    setCopied(email);
+    setTimeout(() => setCopied(null), 2000);
   };
 
   return (
@@ -20,7 +20,7 @@ const Contact: React.FC = () => {
         <div className="absolute inset-0 opacity-10 bg-wood-pattern pointer-events-none"></div>
         <div className="absolute inset-0 bg-gradient-to-br from-wood-950 via-transparent to-black/20 pointer-events-none"></div>
 
-        <div className="relative z-10 p-8 pt-12 lg:p-20 xl:p-24 flex flex-col h-full justify-center">
+        <div className="relative z-10 p-8 pt-28 lg:p-20 lg:pt-32 xl:p-24 xl:pt-32 flex flex-col h-full justify-center">
             
             <div className="mb-10 lg:mb-16">
                 <span className="text-wood-400 font-bold uppercase tracking-[0.2em] text-xs md:text-sm block mb-4">
@@ -36,37 +36,42 @@ const Contact: React.FC = () => {
             </div>
 
             <div className="space-y-4 lg:space-y-6">
-                {/* Phone Item */}
-                <a href="tel:+38651626066" className="group flex items-center gap-4 md:gap-6 p-4 -mx-4 rounded-xl hover:bg-wood-900/50 transition-all duration-300 border border-transparent hover:border-wood-800">
+                {/* Phones */}
+                {CONTACTS.map((c) => (
+                <a key={c.tel} href={`tel:${c.tel}`} className="group flex items-center gap-4 md:gap-6 p-4 -mx-4 rounded-xl hover:bg-wood-900/50 transition-all duration-300 border border-transparent hover:border-wood-800">
                     <div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-wood-900 border border-wood-800 flex items-center justify-center text-wood-400 group-hover:text-white group-hover:bg-wood-600 transition-colors shrink-0 shadow-lg">
                         <Phone size={24} />
                     </div>
                     <div>
-                        <p className="text-xs text-wood-500 uppercase tracking-wider font-bold mb-1 group-hover:text-wood-400 transition-colors">Pokličite nas</p>
-                        <p className="text-2xl md:text-3xl font-serif text-white group-hover:text-wood-300 transition-colors font-medium">051 626 066</p>
+                        <p className="text-xs text-wood-500 uppercase tracking-wider font-bold mb-1 group-hover:text-wood-400 transition-colors">{c.name}</p>
+                        <p className="text-2xl md:text-3xl font-serif text-white group-hover:text-wood-300 transition-colors font-medium">{c.phone}</p>
                     </div>
                     <ArrowRight className="ml-auto text-wood-700 group-hover:text-white opacity-0 group-hover:opacity-100 transform -translate-x-4 group-hover:translate-x-0 transition-all duration-300 hidden sm:block" />
                 </a>
+                ))}
 
-                {/* Email Item */}
-                <div className="group flex items-center gap-4 md:gap-6 p-4 -mx-4 rounded-xl hover:bg-wood-900/50 transition-all duration-300 border border-transparent hover:border-wood-800 relative cursor-pointer" onClick={(e) => { if(!copied) { window.location.href = 'mailto:kosi.kristjan@gmail.com'; } }}>
-                     <div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-wood-900 border border-wood-800 flex items-center justify-center text-wood-400 group-hover:text-white group-hover:bg-wood-600 transition-colors shrink-0 shadow-lg">
-                        <Mail size={24} />
-                    </div>
-                    <div className="flex-grow min-w-0">
-                        <p className="text-xs text-wood-500 uppercase tracking-wider font-bold mb-1 group-hover:text-wood-400 transition-colors">Pišite nam</p>
-                        <p className="text-xl md:text-2xl font-serif text-white group-hover:text-wood-300 transition-colors break-all font-medium">
-                            kosi.kristjan@gmail.com
-                        </p>
-                    </div>
-                    <button 
-                        onClick={copyEmail}
-                        className="p-3 text-wood-600 hover:text-white transition-colors z-20 hover:bg-wood-800 rounded-full"
+                {/* Emails */}
+                {CONTACTS.map((c) => (
+                <div key={c.email} className="group flex items-center gap-4 md:gap-6 p-4 -mx-4 rounded-xl hover:bg-wood-900/50 transition-all duration-300 border border-transparent hover:border-wood-800">
+                    <a href={`mailto:${c.email}`} className="flex items-center gap-4 md:gap-6 flex-grow min-w-0">
+                        <span className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-wood-900 border border-wood-800 flex items-center justify-center text-wood-400 group-hover:text-white group-hover:bg-wood-600 transition-colors shrink-0 shadow-lg">
+                            <Mail size={24} />
+                        </span>
+                        <span className="min-w-0">
+                            <span className="block text-xs text-wood-500 uppercase tracking-wider font-bold mb-1 group-hover:text-wood-400 transition-colors">{c.name}</span>
+                            <span className="block text-lg md:text-2xl font-serif text-white group-hover:text-wood-300 transition-colors break-all font-medium">{c.email}</span>
+                        </span>
+                    </a>
+                    <button
+                        onClick={() => copyEmail(c.email)}
+                        className="p-3 text-wood-600 hover:text-white transition-colors hover:bg-wood-800 rounded-full shrink-0"
                         title="Kopiraj naslov"
+                        aria-label={`Kopiraj ${c.email}`}
                     >
-                         {copied ? <Check size={20} className="text-green-500" /> : <Copy size={20} />}
+                        {copied === c.email ? <Check size={20} className="text-green-500" /> : <Copy size={20} />}
                     </button>
                 </div>
+                ))}
 
                 {/* Address Item */}
                 <a href="https://www.google.com/maps/dir//Kolodvorska+cesta+4,+2270+Ormož" target="_blank" rel="noreferrer" className="group flex items-center gap-4 md:gap-6 p-4 -mx-4 rounded-xl hover:bg-wood-900/50 transition-all duration-300 border border-transparent hover:border-wood-800">
@@ -87,7 +92,7 @@ const Contact: React.FC = () => {
             <div className="mt-12 pt-8 border-t border-wood-900/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-wood-600 text-sm">
                  <div className="flex items-center gap-2">
                     <ShieldCheck size={16} />
-                    <span className="font-semibold text-wood-500">MK Mizarstvo Kosi d.o.o.</span>
+                    <span className="font-semibold text-wood-500">{BUSINESS_NAME}</span>
                  </div>
                  <p className="text-wood-700">Davčna št: <span className="text-wood-500">SI 65933281</span></p>
             </div>

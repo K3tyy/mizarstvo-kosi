@@ -1,7 +1,7 @@
 
 import React from 'react';
-import { Quote, Users, HeartHandshake, MessageSquare, ShieldCheck } from 'lucide-react';
-import { TEAM } from '../constants';
+import { Quote, HeartHandshake, MessageSquare, ShieldCheck } from 'lucide-react';
+import { BUSINESS_NAME } from '../constants';
 
 const AboutPage: React.FC = () => {
   return (
@@ -12,7 +12,7 @@ const AboutPage: React.FC = () => {
          <div className="max-w-4xl mx-auto px-4">
             <h1 className="text-3xl md:text-5xl font-serif font-bold mb-4 md:mb-6">Zgodba o tradiciji in novem začetku</h1>
             <p className="text-wood-200 text-base md:text-lg max-w-2xl mx-auto">
-               MK mizarstvo Kristjan Kosi d.o.o. – kjer se desetletja izkušenj prelijejo v sodobno vizijo mizarstva.
+               {BUSINESS_NAME} – kjer se desetletja izkušenj prelijejo v sodobno vizijo mizarstva.
             </p>
          </div>
       </div>
@@ -31,7 +31,7 @@ const AboutPage: React.FC = () => {
                   Kristjan Kosi ni začel iz ničle. Svojo pot je začel v očetovi mizarski delavnici, kjer je od malih nog spoznaval vonj sveže žaganega lesa in natančnost, ki jo zahteva mizarstvo. Skozi leta dela pod očetovim mentorstvom je usvojil klasične tehnike in spoštovanje do materiala.
                 </p>
                 <p>
-                  Leta 2024 se je odločil za velik korak – odprtje lastnega podjetja <strong>MK mizarstvo Kristjan Kosi d.o.o.</strong> Njegov cilj je bil jasen: ohraniti neprecenljivo družinsko znanje o mizarstvu, a mu dodati svežino, sodoben dizajn in najnovejšo tehnologijo izrisa ter obdelave.
+                  Leta 2024 se je odločil za velik korak – odprtje lastnega podjetja <strong>{BUSINESS_NAME}</strong> Njegov cilj je bil jasen: ohraniti neprecenljivo družinsko znanje o mizarstvu, a mu dodati svežino, sodoben dizajn in najnovejšo tehnologijo izrisa ter obdelave.
                 </p>
                 <p>
                   Danes MKK predstavlja most med staro šolo kakovosti in novo šolo funkcionalne estetike.
@@ -39,7 +39,7 @@ const AboutPage: React.FC = () => {
               </div>
             </div>
             <div className="relative order-1 lg:order-2">
-               {/* Elegant craftsman frame reserved for father & son portrait */}
+               {/* Elegant craftsman frame */}
                <div className="w-full min-h-[360px] md:min-h-[480px] bg-gradient-to-br from-wood-900 via-wood-850 to-wood-950 text-white rounded-sm shadow-2xl p-8 md:p-12 flex flex-col justify-between relative overflow-hidden border border-wood-700">
                   <div className="absolute -right-16 -top-16 w-48 h-48 rounded-full bg-wood-500/10 blur-3xl pointer-events-none"></div>
 
@@ -49,18 +49,16 @@ const AboutPage: React.FC = () => {
                   </div>
 
                   <div className="relative z-10 my-auto text-center py-6">
-                     <div className="w-20 h-20 mx-auto rounded-full bg-wood-800/80 border border-wood-600/50 flex items-center justify-center text-wood-300 mb-6 shadow-inner">
-                        <Users className="w-10 h-10 text-wood-300" strokeWidth={1.5} />
-                     </div>
-                     <h3 className="text-2xl md:text-3xl font-serif font-bold text-white mb-2">Kristjan & Jože Kosi</h3>
-                     <p className="text-wood-300 font-serif italic text-base md:text-lg mb-4">Oče in sin – vez znanja, izkušenj in natančnosti</p>
+                     <img src="slike/logo-mkk-znak.webp" alt="Logotip MKK" width={360} height={183} className="w-44 md:w-52 h-auto mx-auto mb-6" />
+                     <h3 className="text-2xl md:text-3xl font-serif font-bold text-white mb-2">Kristjan Kosi</h3>
+                     <p className="text-wood-300 font-serif italic text-base md:text-lg mb-4">Lastnik in direktor</p>
                      <p className="text-wood-400 text-xs md:text-sm max-w-sm mx-auto leading-relaxed">
                         Več desetletij predanosti lesu in mojstrski obdelavi, ki se iz roda v rod preliva v sodobne rešitve za vaš dom.
                      </p>
                   </div>
 
                   <div className="relative z-10 pt-4 border-t border-wood-800/80 flex items-center justify-between text-xs text-wood-400">
-                     <span>MK mizarstvo Kristjan Kosi d.o.o.</span>
+                     <span>{BUSINESS_NAME}</span>
                      <span className="italic text-wood-500">Ormož, Slovenija</span>
                   </div>
                </div>
@@ -116,21 +114,12 @@ const AboutPage: React.FC = () => {
                <h3 className="text-2xl md:text-3xl font-serif font-bold text-wood-900 mt-1">Kdo stoji za vašim projektom</h3>
              </div>
 
-             <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-10 max-w-4xl mx-auto">
-                {TEAM.map((member) => (
-                   <div key={member.id} className="group text-center">
-                      <div className="relative mb-6 overflow-hidden rounded-sm mx-auto aspect-[3/4] max-w-[300px] sm:max-w-none">
-                         <img 
-                           src={member.image} 
-                           alt={member.name} loading="lazy" decoding="async"
-                           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 filter grayscale group-hover:grayscale-0"
-                         />
-                         <div className="absolute inset-0 bg-wood-900/10 group-hover:bg-transparent transition-colors"></div>
-                      </div>
-                      <h3 className="text-xl font-serif font-bold text-wood-900">{member.name}</h3>
-                      <p className="text-wood-500 font-medium text-sm uppercase tracking-wide mt-1">{member.role}</p>
-                   </div>
-                ))}
+             <div className="max-w-3xl mx-auto bg-white p-8 md:p-10 border border-wood-200/80 rounded-sm shadow-sm text-center">
+                <h4 className="text-xl md:text-2xl font-serif font-bold text-wood-900">Kristjan Kosi</h4>
+                <p className="text-wood-500 font-medium text-sm uppercase tracking-wide mt-1 mb-5">Lastnik in direktor</p>
+                <p className="text-wood-700 text-base md:text-lg leading-relaxed">
+                   Kristjan Kosi kot lastnik in direktor vodi ekipo mizarjev in drugih strokovnjakov, ki pri vsakem projektu zagotavlja kakovost in natančnost – od prve izmere do končne montaže.
+                </p>
              </div>
           </div>
 

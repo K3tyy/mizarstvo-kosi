@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { Quote } from 'lucide-react';
+import { BUSINESS_NAME } from '../constants';
 
 const About: React.FC = () => {
   return (
@@ -18,7 +19,7 @@ const About: React.FC = () => {
             
             <div className="prose prose-base md:prose-lg text-wood-700/80 mb-8">
               <p>
-                MK Mizarstvo Kosi d.o.o. je nastalo kot nadaljevanje bogate družinske tradicije. Kristjan Kosi je svoja znanja klesal v očetovi delavnici, kjer se je naučil, da pravi mizar ne pozna bližnjic.
+                {BUSINESS_NAME} je nastalo kot nadaljevanje bogate družinske tradicije. Kristjan Kosi je svoja znanja klesal v očetovi delavnici, kjer se je naučil, da pravi mizar ne pozna bližnjic.
               </p>
               <p>
                 Leta 2024 se je podal na samostojno pot v Ormožu, kjer z najsodobnejšo tehnologijo in spoštovanjem do lesa uresničuje vizije najzahtevnejših strank. Vsak izdelek je unikaten podpis kakovosti.

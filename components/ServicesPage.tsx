@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { SERVICES, GALLERY_IMAGES } from '../constants';
+import { SERVICES, imagesForService, BUSINESS_NAME } from '../constants';
 import Process from './Process';
 import { ArrowLeft, CheckCircle, Leaf, Plus, X, ChevronLeft, ChevronRight, Image as ImageIcon } from 'lucide-react';
 import Button from './Button';
@@ -39,7 +39,7 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
 
   // Dedicated gallery photos for the selected service
   const serviceImages: ProjectImage[] = selectedService
-    ? GALLERY_IMAGES.filter(img => img.category === selectedService.id)
+    ? imagesForService(selectedService.id)
     : [];
 
   const activeSubcategory = selectedService?.subcategories?.find(sub => sub.id === selectedSubcategoryId);
@@ -232,7 +232,7 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-wood-950/80 via-transparent to-transparent flex items-end p-6">
                       <div className="text-white">
-                        <p className="text-xs uppercase tracking-widest text-wood-300 font-bold mb-1">MK mizarstvo Kristjan Kosi</p>
+                        <p className="text-xs uppercase tracking-widest text-wood-300 font-bold mb-1">{BUSINESS_NAME}</p>
                         <p className="font-serif text-lg font-bold">{selectedService.title}</p>
                       </div>
                     </div>
@@ -240,8 +240,7 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
                </div>
             </div>
 
-            {/* DEDICATED SERVICE GALLERY (izpuščeno pri opremljanju celotnih objektov) */}
-            {selectedService.id !== 'oprema-stanovanj' && (
+            {/* DEDICATED SERVICE GALLERY */}
               <div className="mt-16 md:mt-24 pt-12 md:pt-16 border-t border-wood-200">
                 <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
                   <div>
@@ -288,7 +287,6 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ initialServiceId, onNavigat
                   </div>
                 )}
               </div>
-            )}
 
             {/* LIGHTBOX MODAL */}
             {lightboxIndex !== null && serviceImages[lightboxIndex] && (

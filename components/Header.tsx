@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
-import { NAV_LINKS } from '../constants';
+import { NAV_LINKS, BUSINESS_NAME } from '../constants';
 import { pathFor, PageType } from '../seo';
 
 interface HeaderProps {
@@ -51,12 +51,13 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, activePage }) => {
           <div className="flex-shrink-0 flex items-center">
             <a 
               href="./" 
+              aria-label={BUSINESS_NAME}
               onClick={(e) => handleLinkClick(e, 'domov')}
               className={`font-serif text-2xl font-bold tracking-tighter flex items-center gap-2 group`}
             >
-              <span className={`text-base sm:text-lg md:text-xl lg:text-2xl font-serif font-bold tracking-tight transition-colors duration-300 ${isDarkText ? 'text-wood-900' : 'text-white'}`}>
-                <span className="hidden xs:inline sm:inline">MK mizarstvo Kristjan Kosi d.o.o.</span>
-                <span className="sm:hidden xs:hidden">MKK d.o.o.</span>
+              <img src="slike/logo-mkk-znak.webp" alt="" width={360} height={183} className="h-10 md:h-12 w-auto" />
+              <span className={`text-base sm:text-lg lg:text-xl font-serif font-bold tracking-tight whitespace-nowrap transition-colors duration-300 ${isDarkText ? 'text-wood-900' : 'text-white'}`}>
+                <span className="hidden sm:inline md:hidden lg:inline">{BUSINESS_NAME}</span>
               </span>
             </a>
           </div>

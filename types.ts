@@ -37,6 +37,7 @@ export interface ProjectImage {
   title: string;
   category: string;
   subcategory?: string;
+  alsoIn?: string[]; // other service ids whose gallery also shows this photo
 }
 
 export interface ContactFormData {
@@ -44,11 +45,4 @@ export interface ContactFormData {
   email: string;
   phone: string;
   message: string;
-}
-
-export interface TeamMember {
-  id: number;
-  name: string;
-  role: string;
-  image: string;
 }

@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { NAV_LINKS, SERVICES } from '../constants';
+import { NAV_LINKS, SERVICES, CONTACTS, BUSINESS_NAME } from '../constants';
 import { pathFor, PageType } from '../seo';
 import { Facebook, Instagram, Shield } from 'lucide-react';
 
@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
           
           {/* Brand */}
           <div className="text-center md:text-left">
-            <h3 className="text-2xl md:text-3xl font-serif font-bold mb-4 md:mb-6 text-wood-900">MK Mizarstvo Kosi</h3>
+            <img src="slike/logo-mkk.webp" alt={`Logotip ${BUSINESS_NAME}`} width={698} height={560} loading="lazy" decoding="async" className="w-44 md:w-52 h-auto mb-4 md:mb-6 mx-auto md:mx-0" />
             <p className="text-wood-700 text-sm leading-relaxed max-w-xs mx-auto md:mx-0 font-medium">
               Vrhunska izdelava pohištva po meri v Ormožu. Združujemo neprecenljivo družinsko znanje s sodobnim dizajnom.
             </p>
@@ -50,11 +50,16 @@ const Footer: React.FC = () => {
           <div className="text-center md:text-left">
             <h4 className="text-sm font-bold uppercase tracking-widest mb-4 md:mb-6 text-wood-500">Kontakt & Podatki</h4>
             <ul className="space-y-3 text-base text-wood-800">
-              <li className="font-semibold">MK Mizarstvo Kosi d.o.o.</li>
+              <li className="font-semibold">{BUSINESS_NAME}</li>
               <li>Kolodvorska cesta 4</li>
               <li>2270 Ormož</li>
-              <li><a href="tel:+38651626066" className="hover:text-wood-500 transition-colors">051 626 066</a></li>
-              <li><a href="mailto:kosi.kristjan@gmail.com" className="hover:text-wood-500 transition-colors">kosi.kristjan@gmail.com</a></li>
+              {CONTACTS.map((c) => (
+                <li key={c.tel}>
+                  <span className="block text-sm text-wood-600">{c.name}</span>
+                  <a href={`tel:${c.tel}`} className="block hover:text-wood-500 transition-colors">{c.phone}</a>
+                  <a href={`mailto:${c.email}`} className="block break-all hover:text-wood-500 transition-colors">{c.email}</a>
+                </li>
+              ))}
               <li>Davčna št.: SI 65933281</li>
               <li className="pt-4 text-wood-600 text-xs">Ustanovitelj: Kristjan Kosi</li>
             </ul>
@@ -64,7 +69,7 @@ const Footer: React.FC = () => {
         <div className="border-t border-wood-300/50 pt-8 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-4">
           <div className="flex flex-col md:flex-row items-center gap-2 md:gap-6 text-center md:text-left">
             <p className="text-wood-600 text-xs md:text-sm font-medium">
-              © {new Date().getFullYear()} MK Mizarstvo Kosi d.o.o. Vse pravice pridržane.
+              © {new Date().getFullYear()} {BUSINESS_NAME} Vse pravice pridržane.
             </p>
             <span className="hidden md:block text-wood-400">|</span>
             <div className="text-wood-500 text-xs md:text-sm flex items-center justify-center md:justify-start gap-0.5">
