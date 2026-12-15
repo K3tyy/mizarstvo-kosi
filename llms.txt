@@ -1,12 +1,12 @@
-# MK mizarstvo Kristjan Kosi d.o.o.
+# MK Mizarstvo Kristjan Kosi d.o.o.
 
 > Družinsko mizarstvo iz Ormoža (Slovenija), ustanovljeno leta 2024. Izdelujemo pohištvo po meri – kuhinje, omare, vrata, lesena okna, stopnice in mize – od pogovora, izmere in 3D izrisa do lastne izdelave in strokovne montaže. Delamo v Ormožu, Prlekiji, na Ptuju, v Ljutomeru in okolici.
 
-- Podjetje: MK mizarstvo Kristjan Kosi d.o.o.
-- Ustanovitelj: Kristjan Kosi, mizar (znanje pridobil v očetovi mizarski delavnici)
+- Podjetje: MK Mizarstvo Kristjan Kosi d.o.o. (kratica MKK)
+- Lastnik in direktor: Kristjan Kosi (znanje pridobil v očetovi mizarski delavnici)
 - Naslov: Kolodvorska cesta 4, 2270 Ormož, Slovenija
-- Telefon: +386 51 626 066 (051 626 066)
-- E-pošta: kosi.kristjan@gmail.com
+- Kristjan Kosi: tel. 051 626 066, kristjan.kosimk@gmail.com
+- Jože Kosi: tel. 031 286 999, kosi.joze@gmail.com
 - Davčna številka: SI 65933281
 - Facebook: https://www.facebook.com/kristjan.kosi
 - Instagram: https://www.instagram.com/mkk_mizarstvo/
@@ -20,13 +20,14 @@
   - Razne izvedbe kuhinjskih pultov (Kerrock, Compact, kamniti...)
   - Popoln izkoristek kotov in predalov
   - Materiali brez vidnih prstnih odtisov in odpornost na vlago
-- [Omare](https://k3tyy.github.io/mizarstvo-kosi/storitve/omare/): Izdelujemo vse vrste omar po meri. Uporabnikom omogočamo popolno prilagoditev med klasičnimi omarami in vgradnimi omarami z dodatnimi možnostmi ter funkcijami po želji stranke.
+- [Omare](https://k3tyy.github.io/mizarstvo-kosi/storitve/omare/): Izdelujemo vse vrste omar po meri. Uporabnikom omogočamo popolno prilagoditev med klasičnimi omarami in vgradnimi omarami z dodatnimi možnostmi ter funkcijami po želji stranke. Zunanjost in notranjost omare si stranka prilagodi sama: izbere videz in materiale, v notranjosti pa fiksne ali izvlečne obešalnike za oblačila ter število polic in predalov.
   - Vgradne omare: Pozabite na neizkoriščene kote in prah na vrhu omar. Naše vgradne omare so prilagojene vašemu prostoru do milimetra natančno. Idealne so za spalnice, hodnike, mansarde (poševnine) in garderobne sobe. Možnost vgradnje skritih prehodov (omare kot prehod / omare kot vrata).
   - Klasične omare: Prostostoječe garderobne in shranjevalne omare, prilagojene vašemu stilu bivanja. Poljubna razporeditev polic, predalov in obešalnikov ter izbira modernih ali klasičnih profilov.
   - Skriti prehodi (omara kot vrata): Inovativna rešitev, kjer del omare deluje kot skrivni prehod ali prehodna vrata v utility, spalnico, shrambo ali garderobo – popolnoma zlite z linijo pohištva brez vidnih rež ali okovja.
   - 100% izkoristek prostora (od tal do stropa)
   - Tiho in mehko zapiranje vrat in predalov
   - Prilagojene rešitve za vsak prostor
+  - Notranjost po vaši izbiri: fiksni ali izvlečni obešalniki, police in predali
   - Možnost vgradnje skritih prehodov (omara kot vrata)
 - [Mize po meri](https://k3tyy.github.io/mizarstvo-kosi/storitve/mize/): Jedilna miza je več kot le kos pohištva; je prostor, kjer se zbere družina. V našem podjetju močno zagovarjamo mize iz masivnega lesa zaradi njihove trajnosti, topline in naravnega videza, hkrati pa se popolnoma prilagodimo individualnim željam in zahtevam stranke.
   - Izbran masiven les (hrast, oreh, jesen) ali dekorji lesnih plošč
@@ -58,17 +59,17 @@
 
 ## Pogosta vprašanja
 
-- **Kje se nahaja mizarstvo Kosi?** MK mizarstvo Kristjan Kosi d.o.o. ima sedež na Kolodvorski cesti 4, 2270 Ormož. Delamo v Ormožu, Prlekiji, na Ptuju, v Ljutomeru in okolici.
+- **Kje se nahaja mizarstvo Kosi?** MK Mizarstvo Kristjan Kosi d.o.o. ima sedež na Kolodvorski cesti 4, 2270 Ormož. Delamo v Ormožu, Prlekiji, na Ptuju, v Ljutomeru in okolici.
 - **Katere izdelke izdelujete?** Izdelujemo kuhinje po meri, vgradne in klasične omare (tudi skrite prehode), notranja in vhodna vrata, lesena okna, stopnice, mize iz masivnega lesa ter opremljamo celotna stanovanja in hiše.
 - **Ali pred izdelavo pripravite 3D izris?** Da. Po pogovoru in natančni izmeri na objektu pripravimo 3D izris, da vidite, kako bo pohištvo izgledalo v vašem prostoru, preden ga izdelamo.
 - **Ali lahko za lesena okna dobim subvencijo Eko sklada?** Da. Ob nakupu lesenih oken se lahko prijavite na javni poziv Eko sklada in pridobite nepovratna finančna sredstva.
 - **Ali poskrbite tudi za montažo?** Da. Pohištvo izdelamo v lastni delavnici in ga tudi strokovno zmontiramo, tako da imate vse na enem mestu – od izmere do končne montaže.
-- **Kako naročim ponudbo?** Pokličite nas na 051 626 066 ali pišite na kosi.kristjan@gmail.com. Dogovorimo se za ogled in izmero ter pripravimo ponudbo.
+- **Kako naročim ponudbo?** Pokličite nas na 051 626 066 ali 031 286 999 oziroma pišite na kristjan.kosimk@gmail.com. Dogovorimo se za ogled in izmero ter pripravimo ponudbo.
 
 ## Strani
 
 - [Domov](https://k3tyy.github.io/mizarstvo-kosi/)
-- [O nas](https://k3tyy.github.io/mizarstvo-kosi/o-nas/): zgodba podjetja in ekipa
+- [O nas](https://k3tyy.github.io/mizarstvo-kosi/o-nas/): zgodba podjetja
 - [Storitve](https://k3tyy.github.io/mizarstvo-kosi/storitve/)
 - [Galerija](https://k3tyy.github.io/mizarstvo-kosi/galerija/): fotografije izdelanih kuhinj, omar, vrat, stopnic in miz
 - [Kontakt](https://k3tyy.github.io/mizarstvo-kosi/kontakt/)

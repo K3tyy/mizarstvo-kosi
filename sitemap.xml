@@ -2,19 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/o-nas/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/kuhinje/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kuhinja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kuhinja-pult.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja-stedilnik.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja-visoke.jpg</image:loc></image:image>
@@ -31,7 +33,11 @@
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/omare/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-tv-stena.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kabinet-omara.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-predsoba.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-spalnica.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-zaobljena.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-hodnik.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-bela.jpg</image:loc></image:image>
@@ -40,31 +46,38 @@
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stenska-obloga-omara.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Omarica1.jpeg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/belaomara.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Belaomara1.jpeg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Belaomara3.jpeg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Rjavaomara1.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Rjavaomara2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/omara1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/omara2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/omara3.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/mize/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/zunanja-miza-nadstresnica.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Okroglamiza1.webp</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Okroglamiza3.jpeg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/robmize.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/okna/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranje-okno.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/okna1.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/okna2.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/vrata/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-kotna-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-hodnik-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/dvokrilna-vrata-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-nadsvetloba-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vhodna-vrata-dvokrilna.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vhodna-vrata-macesen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-poravnana-grce.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-hrast.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-svetli-hrast.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-temna.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-siva.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/lok-vrata-oreh.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-oreh.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-detajl-oreh.jpg</image:loc></image:image>
@@ -77,24 +90,36 @@
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Starinskavrata1.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Starinskavrata2.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/kljukaodvrat.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stokodvrat.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata5.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/kljukaodvrat1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata4.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/stopnice/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice1.jpg</image:loc></image:image>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice-hrast-temne.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice-zavite.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice-zavite-ograja.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice3.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice4.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice5.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/storitve/oprema-stanovanj/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kuhinja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja-stedilnik.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja-visoke.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-tv-stena.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-predsoba.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-spalnica.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-zaobljena.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-hodnik.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-kopalnica.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-delovni-koticek.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-dnevna.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kopalnica.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-ogledalo.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/dnevna-tv-stena.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/knjizna-omara.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/kopalniski-element.jpg</image:loc></image:image>
@@ -103,7 +128,9 @@
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/galerija/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kuhinja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kuhinja-pult.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja-stedilnik.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/modrakuhinja-visoke.jpg</image:loc></image:image>
@@ -117,6 +144,10 @@
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Temnakuhinja1.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Temnakuhinja3.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/belorjavakuhinja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-tv-stena.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kabinet-omara.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-predsoba.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-spalnica.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-zaobljena.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-hodnik.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/ratanomara-bela.jpg</image:loc></image:image>
@@ -125,19 +156,26 @@
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stenska-obloga-omara.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Omarica1.jpeg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/belaomara.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Belaomara1.jpeg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Belaomara3.jpeg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Rjavaomara1.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Rjavaomara2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/omara1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/omara2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/omara3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/zunanja-miza-nadstresnica.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Okroglamiza1.webp</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Okroglamiza3.jpeg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/robmize.webp</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranje-okno.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/okna1.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/okna2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-kotna-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-hodnik-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/dvokrilna-vrata-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-nadsvetloba-bela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vhodna-vrata-dvokrilna.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vhodna-vrata-macesen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-poravnana-grce.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-hrast.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-svetli-hrast.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-temna.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-siva.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/lok-vrata-oreh.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/notranja-vrata-oreh.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata-detajl-oreh.jpg</image:loc></image:image>
@@ -150,16 +188,17 @@
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Starinskavrata1.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/Starinskavrata2.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/kljukaodvrat.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stokodvrat.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata5.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/kljukaodvrat1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/vrata4.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice-hrast-temne.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice-zavite.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice-zavite-ograja.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice3.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice4.jpg</image:loc></image:image>
-    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/stopnice5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-delovni-koticek.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-dnevna.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-kopalnica.jpg</image:loc></image:image>
+    <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/topniska-ogledalo.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/dnevna-tv-stena.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/knjizna-omara.jpg</image:loc></image:image>
     <image:image><image:loc>https://k3tyy.github.io/mizarstvo-kosi/slike/kopalniski-element.jpg</image:loc></image:image>
@@ -168,6 +207,6 @@
   </url>
   <url>
     <loc>https://k3tyy.github.io/mizarstvo-kosi/kontakt/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>

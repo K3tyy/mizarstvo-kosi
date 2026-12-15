@@ -1,4 +1,4 @@
-# MK mizarstvo Kristjan Kosi d.o.o. – all search engines and AI assistants are welcome.
+# MK Mizarstvo Kristjan Kosi d.o.o. – all search engines and AI assistants are welcome.
 User-agent: *
 Allow: /
 
