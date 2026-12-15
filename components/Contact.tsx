@@ -24,7 +24,7 @@ const Contact: React.FC = () => {
             
             <div className="mb-10 lg:mb-16">
                 <span className="text-wood-400 font-bold uppercase tracking-[0.2em] text-xs md:text-sm block mb-4">
-                    Kontakt · Mizarstvo Kosi, Ormož
+                    Kontakt · MK Mizarstvo Kristjan Kosi, Ormož
                 </span>
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-6 leading-tight">
                     Začnimo <br/>
@@ -109,7 +109,7 @@ const Contact: React.FC = () => {
             allowFullScreen={true} 
             loading="lazy" 
             referrerPolicy="no-referrer-when-downgrade"
-            title="Lokacija Mizarstvo Kosi Ormož"
+            title="Lokacija MK Mizarstvo Kristjan Kosi Ormož"
             className="w-full h-full grayscale opacity-70 hover:opacity-100 hover:grayscale-0 transition-all duration-1000 ease-in-out filter"
         ></iframe>
         

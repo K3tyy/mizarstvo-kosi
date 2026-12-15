@@ -88,7 +88,7 @@ export const getRouteMeta = (state: RouteState): RouteMeta => {
 
 export const FAQ: { q: string; a: string }[] = [
   {
-    q: 'Kje se nahaja mizarstvo Kosi?',
+    q: 'Kje se nahaja MK Mizarstvo Kristjan Kosi?',
     a: 'MK Mizarstvo Kristjan Kosi d.o.o. ima sedež na Kolodvorski cesti 4, 2270 Ormož. Delamo v Ormožu, Prlekiji, na Ptuju, v Ljutomeru in okolici.',
   },
   {

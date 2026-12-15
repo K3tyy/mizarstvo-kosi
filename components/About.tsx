@@ -40,7 +40,7 @@ const About: React.FC = () => {
             <div className="relative z-10">
               <img 
                 src="slike/Rjavaomara2.jpg"
-                alt="Klasična omara po meri v toplem lesnem dekorju – MK mizarstvo Kosi, Ormož"
+                alt="Klasična omara po meri v toplem lesnem dekorju – MK Mizarstvo Kristjan Kosi, Ormož"
                 loading="lazy"
                 decoding="async" 
                 className="w-full h-[300px] md:h-[500px] object-cover shadow-2xl rounded-sm"

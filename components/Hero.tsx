@@ -13,7 +13,7 @@ const Hero: React.FC<HeroProps> = ({ onContactClick }) => {
       <div className="absolute inset-0 z-0">
         <img 
           src="slike/sivakuhinjaglavna.jpg" 
-          alt="Siva kuhinja po meri z lesenimi detajli – MK mizarstvo Kosi, Ormož"
+          alt="Siva kuhinja po meri z lesenimi detajli – MK Mizarstvo Kristjan Kosi, Ormož"
           fetchPriority="high"
           decoding="async"
           className="w-full h-full object-cover animate-pulse-slow scale-105"
